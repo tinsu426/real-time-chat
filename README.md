@@ -1,4 +1,4 @@
-# PulseChat — Real-Time Chat Application
+# LinkUp — Real-Time Chat Application
 
 A full-stack real-time messaging application built with **React**, **Tailwind CSS**, **Node.js**, **Express**, **PostgreSQL**, and **Socket.IO**.
 
